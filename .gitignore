@@ -9,5 +9,10 @@ __pycache__
 
 chroma_db
 
+data/*
+!data/.gitkeep
+
+styles/*
+!styles/.gitkeep
 
 
