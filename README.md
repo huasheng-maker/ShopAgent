@@ -23,11 +23,17 @@ pip install -r requirements.txt
 ### 2. 配置 API Key
 
 ```bash
-# 复制配置文件
+# 配置文件
+"""
 cp .env.example .env
+# DashScope API Key (Qwen模型)
+#DASHSCOPE_API_KEY=your_api_key
 
-# 编辑 .env，填入 DashScope API Key
-# DASHSCOPE_API_KEY=your_api_key_here
+# 向量数据库路径
+CHROMA_DB_PATH=./chroma_db
+
+"""
+
 ```
 
 > API Key 获取: https://dashscope.console.aliyun.com/
@@ -47,10 +53,47 @@ task/
 JSON 格式示例:
 ```json
 {
-    "name": "无线蓝牙耳机",
-    "description": "高品质无线蓝牙5.0耳机",
-    "price": 299.00,
-    "category": "数码产品"
+  "status": {
+    "code": 200,
+    "requestId": "bbc1f380-6e7f-4db2-b179-cf7c1a9985cd"
+  },
+  "productInfo": {
+    "id": 1558,
+    "displayName": "Quechua Easy-to-Carry Blue Water Bottle",
+    "brandName": "Quechua",
+    "articleNumber": "969536",
+    "gender": "Unisex",
+    "ageGroup": "Adults-Unisex",
+    "baseColour": "Blue"
+  },
+  "pricing": {
+    "price": 699,
+    "discountedPrice": 699,
+    "vat": 14.5,
+    "codEnabled": true
+  },
+  "categorization": {
+    "masterCategory": "Accessories",
+    "subCategory": "Water Bottle",
+    "articleType": "Water Bottle",
+    "usage": "Sports",
+    "season": "Fall",
+    "year": "2010"
+  },
+  "specifications": {
+    "weight": "0",
+    "size": "0.6LTR",
+    "isFragile": false,
+    "isReturnable": true
+  },
+  "description": {
+    "summary": "Extremely light weight, approximately 150g. Easy to carry with a tight lid and safety latch to prevent leaks. Solvent-free, anti-flaking inner coating. 100% recyclable.",
+    "rawHtml": "<p>Extremely light weight, ... [See full HTML in original]</p>"
+  },
+  "media": {
+    "defaultImage": "http://assets.myntassets.com/v1/images/style/properties/564c1317c204066e6e7c440cfb69e7f5_images.jpg",
+    "frontImage": "http://assets.myntassets.com/v1/images/style/properties/a8e5f70a0d26653749f0d34f1b1adc1c_images.jpg"
+  }
 }
 ```
 
