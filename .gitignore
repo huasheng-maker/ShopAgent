@@ -1,0 +1,13 @@
+.idea
+
+.vscode
+
+.env
+
+
+__pycache__
+
+chroma_db
+
+
+
